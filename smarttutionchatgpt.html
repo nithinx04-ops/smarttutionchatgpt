@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Tuitions</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+/* NAVBAR */
+nav {
+    background: #0d47a1;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img {
+    height: 50px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #0d47a1, #42a5f5);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    background: #ffcc00;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+    background: #0d47a1;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <img src="https://content3.jdmagicbox.com/comp/coimbatore/m9/0422px422.x422.220818235207.f7m9/catalogue/smartuitions-vadavalli-tuition-centre-new-coimbatore-tutorials-b9iyj4ufwe.jpg" alt="logo">
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Programs</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Build Strong Foundation. Achieve Centum.</h1>
+    <p>LKG to Class 12 | CBSE | ICSE | IGCSE | IB</p>
+    <button onclick="callNow()">Call Now</button>
+    <button>Enroll Now</button>
+</section>
+
+<!-- PROGRAMS -->
+<section class="section">
+    <h2>Our Programs</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Regular Batch</h3>
+            <p>Daily academic support and concept clarity.</p>
+        </div>
+
+        <div class="card">
+            <h3>Test Batch</h3>
+            <p>Weekly tests to improve IQ and performance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Centum Batch</h3>
+            <p>One-on-one focus for top marks.</p>
+        </div>
+
+        <div class="card">
+            <h3>Techno Batch</h3>
+            <p>Strong foundation from basics.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" style="background:#e3f2fd;">
+    <h2>Why Choose Us?</h2>
+    <div class="cards">
+
+        <div class="card">Concept Clarity</div>
+        <div class="card">Fun-Based Learning</div>
+        <div class="card">Expert Trainers</div>
+        <div class="card">Weekly Analysis</div>
+        <div class="card">CCTV Secured Campus</div>
+        <div class="card">Assured Improvement</div>
+
+    </div>
+</section>
+
+<!-- LOCATION -->
+<section class="section">
+    <h2>Our Locations</h2>
+    <p>
+        No.4, Om Ganesh Nagar,<br>
+        Behind Kaatu Vinayagar Koil,<br>
+        Vadavalli, Coimbatore - 641041
+    </p>
+
+    <p>
+        Little Indians Academy,<br>
+        SRP Nagar, Sai Baba Colony,<br>
+        Coimbatore - 641011
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="section" style="background:#e3f2fd;">
+    <h2>Contact Us</h2>
+    <p>Supervisor: Anthony</p>
+    <p>Phone: 93457 13457</p>
+    <p>Monday - Saturday</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Smart Tuitions | Admissions Open Now</p>
+</footer>
+
+<script>
+function callNow() {
+    window.location.href = "tel:9345713457";
+}
+</script>
+
+</body>
+</html>
